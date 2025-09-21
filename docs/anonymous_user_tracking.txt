@@ -1,0 +1,47 @@
+User approved Claude's plan:
+  ⎿  Anonymous User Tracking & Personalized Recommendations Plan
+
+     Recommended Approach: Hybrid Anonymous Profile System
+
+     Phase 1: Anonymous Session Management
+
+     1. Generate Anonymous IDs: Create UUID-based anonymous session tokens in Next.js frontend
+     2. Backend Session Tracking: Add anonymous session entity and repository to store user activity
+     3. Activity Tracking Service: Track ad views, searches, category browsing, and dwell time
+     4. Browser Storage Integration: Use localStorage to persist anonymous ID across browser sessions
+
+     Phase 2: Data Collection Enhancement
+
+     1. Enhanced View Tracking: Extend existing /api/ads/{id}/view endpoint to accept anonymous session data
+     2. Search Tracking: Add endpoints to track search queries and filters used by anonymous users
+     3. Category Interest Tracking: Monitor which categories users browse most frequently
+     4. Geographic Data: Collect IP-based location data for location-relevant recommendations
+
+     Phase 3: Recommendation Engine
+
+     1. Collaborative Filtering: Recommend ads based on similar anonymous user patterns
+     2. Content-Based Filtering: Suggest ads similar to previously viewed ones
+     3. Category Affinity: Recommend ads from frequently browsed categories
+     4. Location-Based: Show ads from user's geographic area
+     5. Trending/Popular: Surface ads with high view counts in user's interest areas
+
+     Phase 4: API Integration
+
+     1. Recommendations Endpoint: GET /api/recommendations/anonymous/{sessionId}
+     2. User Interest Profiling: Build interest profiles based on accumulated behavior
+     3. Real-time Updates: Update recommendations as users interact with the platform
+     4. A/B Testing Framework: Test different recommendation algorithms
+
+     Privacy & Performance Considerations
+
+     - GDPR Compliance: Anonymous tracking with opt-out options
+     - Data Retention: Configurable retention periods for anonymous sessions
+     - Performance: Efficient querying with indexes on session tracking tables
+     - Migration Path: Easy conversion of anonymous profiles when users register
+
+     Technical Implementation
+
+     - Database: New tables for anonymous sessions, activities, and user interests
+     - Caching: Redis for real-time recommendation caching
+     - Background Jobs: Periodic recommendation updates and cleanup
+     - Analytics: Track recommendation effectiveness and user engagement

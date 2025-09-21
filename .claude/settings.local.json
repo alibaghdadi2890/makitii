@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp:*)",
+      "Bash(rm:*)",
+      "Bash(mkdir:*)",
+      "Bash(dotnet build)",
+      "Bash(npm install)",
+      "Bash(move api-client.ts api-client-old.ts)",
+      "Bash(move api-client-fixed.ts api-client.ts)",
+      "Bash(mv:*)",
+      "Bash(npm run build:*)",
+      "Bash(dotnet build:*)"
+    ],
+    "deny": [],
+    "defaultMode": "acceptEdits"
+  }
+}

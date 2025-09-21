@@ -1,0 +1,84 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.36105.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{E2733EF2-CC97-4BC0-8C09-BF5D537B5C84}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Makitii.Domain", "src\Core\Makitii.Domain\Makitii.Domain.csproj", "{55ED68F3-C7A3-40D4-BCC7-20479ECAB278}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Makitii.Application", "src\Core\Makitii.Application\Makitii.Application.csproj", "{0740744D-AF7E-442D-AC7C-B02DC205D194}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{BA58EF13-96BA-44E3-AD22-587FE6F63E91}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Makitii.Infrastructure", "src\Infrastructure\Makitii.Infrastructure\Makitii.Infrastructure.csproj", "{0AD42DDE-CEF7-4438-9D67-4F186C61B6D2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{464690A3-4680-433B-84DD-F6AE81C453DC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Makitii.User.API", "src\Presentation\Makitii.User.API\Makitii.User.API.csproj", "{3C909120-23B3-4491-BB66-4E7A232E2998}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Makitii.Database.Migrations", "src\Infrastructure\Makitii.Database.Migrations\Makitii.Database.Migrations.csproj", "{34368C78-1DFB-4131-803D-57C5F275F038}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{304FA42C-5789-4C10-A287-C4229186DE4A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Makitii.Migrations.Console", "src\Services\Makitii.Migrations.Console\Makitii.Migrations.Console.csproj", "{B4403D33-D706-49BE-B27A-AEB86D4DA0FA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Makitii.Admin.API", "src\Presentation\Makitii.Admin.API\Makitii.Admin.API.csproj", "{149174C6-2686-E96A-DB91-050BBF12E559}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{55ED68F3-C7A3-40D4-BCC7-20479ECAB278}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{55ED68F3-C7A3-40D4-BCC7-20479ECAB278}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{55ED68F3-C7A3-40D4-BCC7-20479ECAB278}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{55ED68F3-C7A3-40D4-BCC7-20479ECAB278}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0740744D-AF7E-442D-AC7C-B02DC205D194}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0740744D-AF7E-442D-AC7C-B02DC205D194}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0740744D-AF7E-442D-AC7C-B02DC205D194}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0740744D-AF7E-442D-AC7C-B02DC205D194}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0AD42DDE-CEF7-4438-9D67-4F186C61B6D2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0AD42DDE-CEF7-4438-9D67-4F186C61B6D2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0AD42DDE-CEF7-4438-9D67-4F186C61B6D2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0AD42DDE-CEF7-4438-9D67-4F186C61B6D2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3C909120-23B3-4491-BB66-4E7A232E2998}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C909120-23B3-4491-BB66-4E7A232E2998}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C909120-23B3-4491-BB66-4E7A232E2998}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C909120-23B3-4491-BB66-4E7A232E2998}.Release|Any CPU.Build.0 = Release|Any CPU
+		{34368C78-1DFB-4131-803D-57C5F275F038}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34368C78-1DFB-4131-803D-57C5F275F038}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34368C78-1DFB-4131-803D-57C5F275F038}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34368C78-1DFB-4131-803D-57C5F275F038}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B4403D33-D706-49BE-B27A-AEB86D4DA0FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4403D33-D706-49BE-B27A-AEB86D4DA0FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4403D33-D706-49BE-B27A-AEB86D4DA0FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4403D33-D706-49BE-B27A-AEB86D4DA0FA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{149174C6-2686-E96A-DB91-050BBF12E559}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{149174C6-2686-E96A-DB91-050BBF12E559}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{149174C6-2686-E96A-DB91-050BBF12E559}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{149174C6-2686-E96A-DB91-050BBF12E559}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{E2733EF2-CC97-4BC0-8C09-BF5D537B5C84} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{55ED68F3-C7A3-40D4-BCC7-20479ECAB278} = {E2733EF2-CC97-4BC0-8C09-BF5D537B5C84}
+		{0740744D-AF7E-442D-AC7C-B02DC205D194} = {E2733EF2-CC97-4BC0-8C09-BF5D537B5C84}
+		{BA58EF13-96BA-44E3-AD22-587FE6F63E91} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{0AD42DDE-CEF7-4438-9D67-4F186C61B6D2} = {BA58EF13-96BA-44E3-AD22-587FE6F63E91}
+		{464690A3-4680-433B-84DD-F6AE81C453DC} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{3C909120-23B3-4491-BB66-4E7A232E2998} = {464690A3-4680-433B-84DD-F6AE81C453DC}
+		{34368C78-1DFB-4131-803D-57C5F275F038} = {BA58EF13-96BA-44E3-AD22-587FE6F63E91}
+		{304FA42C-5789-4C10-A287-C4229186DE4A} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{B4403D33-D706-49BE-B27A-AEB86D4DA0FA} = {304FA42C-5789-4C10-A287-C4229186DE4A}
+		{149174C6-2686-E96A-DB91-050BBF12E559} = {464690A3-4680-433B-84DD-F6AE81C453DC}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {22A4A100-1AF9-4D73-A9B6-563929C1F866}
+	EndGlobalSection
+EndGlobal
